@@ -1,0 +1,3 @@
+# Zadanie 4
+
+Dla prostej klasy (takiej jak klasa A ze składnikiem int i; na slajdach „wykładowych”) napisz przeciążone operatory ++, -- (pre- i post-), jednoargumentowe + i - oraz dwuargumentowe + i -. Uwaga: chodzi o funkcje globalne. W programie dopisz przykłady demonstrujące ile maksymalnie znaków + (-) można postawić przed lub za obiektem typu A, żeby kod był nadal ważny i działający. Jest to zależne od implementacji operatorów (w szczególności tego, czy zwracany typ jest z const czy bez – wobec operacji przenoszenia rekomenduje się nieużywanie const). W pliku a.h jest definicja klasy A, którą należy uzupełnić o deklaracje (przyjaźni) metod globalnych, ich definicje napisać w pliku a.cpp.

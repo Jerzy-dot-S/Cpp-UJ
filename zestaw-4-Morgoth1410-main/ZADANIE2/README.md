@@ -1,0 +1,3 @@
+# Zadanie 2
+
+Napisać kod dla klasy TArr realizujący idiom Copy-On-Write (bardzo podobny przykład jest na slajdach „wykładowych”). Proszę zaimplementować konstruktory: zwykły, kopiujący, przenoszący, operatory= kopiujący i przenoszący, destruktor oraz metodę change, która właśnie „coś zmienia” w zasobie, czyli tablicy do wskaźnika buf i powodującą wykonanie „głębokiej kopii”. W pliku tarr.h mamy definicję klasy TArr i deklaracje jej metod, definicje metod należy napisać w pliku tarr.cpp, są tam pozostawione definicje metod ref_count() i print() oraz operator[]. W pliku main.cpp mamy przykładowy program. Testy (Google Test) do użycia z CMake.
