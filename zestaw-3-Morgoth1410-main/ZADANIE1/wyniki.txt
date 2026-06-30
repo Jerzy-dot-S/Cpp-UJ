@@ -1,0 +1,27 @@
+N = 100000
+
+=== INSERT ===
+vector back   : 12.00 ms
+vector front  : 33380.00 ms
+vector middle : 16592.00 ms
+
+deque  back   : 4.00 ms
+deque  front  : 6.00 ms
+deque  middle : 22492.00 ms
+
+list   back   : 12.00 ms
+list   front  : 10.00 ms
+list   middle : 49542.00 ms
+
+=== ERASE ===
+vector back   : 1.00 ms
+vector front  : 30999.00 ms
+vector middle : 15499.00 ms
+
+deque  back   : 2.00 ms
+deque  front  : 2.00 ms
+deque  middle : 20528.00 ms
+
+list   back   : 4.00 ms
+list   front  : 4.00 ms
+list   middle : 12296.00 ms
